@@ -1,0 +1,30 @@
+{
+  "name": "package-apple-music",
+  "version": "1.0.0",
+  "description": "Apple Music",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "format": "prettier --write .",
+    "install:components": "cd ./components && npm install",
+    "build:components": "cd ./components && npm run build",
+    "dev:components": "cd ./components && npm run dev",
+    "postinstall": "run-p install:*",
+    "build": "run-p build:*",
+    "dev": "run-p dev:*"
+  },
+  "author": "",
+  "license": "ISC",
+  "grid_editor": {
+    "componentsPath": "components/dist/components.js",
+    "preferenceComponent": "apple-music-preference",
+    "shortDescription": "Control Apple Music playback through Grid modules.",
+    "mainIcon": "apple-music-icon.svg",
+    "menuIcon": "apple-music-icon.svg"
+  },
+  "devDependencies": {
+    "npm-run-all": "^4.1.5",
+    "prettier": "^3.5.3",
+    "prettier-plugin-svelte": "^3.3.3"
+  }
+}
